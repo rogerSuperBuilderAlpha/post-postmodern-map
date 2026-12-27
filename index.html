@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Post-Postmodernism & Metamodernism Map</title>
+<style>
+  body { margin:0; font-family: system-ui, sans-serif; background:#0f172a; color:#e2e8f0; }
+  .tabs { display:flex; background:#1e293b; padding:12px; gap:8px; position:sticky; top:0; }
+  .tab { padding:10px 20px; cursor:pointer; border-radius:6px; background:#334155; }
+  .tab.active { background:#7c3aed; color:white; }
+  .content { display:none; padding:30px; max-width:1200px; margin:0 auto; }
+  .content.active { display:block; }
+  h1 { text-align:center; color:#a78bfa; }
+  .category { background:#1e293b; margin:16px 0; padding:16px; border-radius:10px; border-left:4px solid #7c3aed; }
+  .category h2 { margin-top:0; color:#22d3ee; }
+  ul { columns:2; }
+  #graph { height:700px; background:#0f172a; border-radius:12px; position:relative; }
+</style>
+</head>
+<body>
+<div class="tabs">
+  <div class="tab active" onclick="show('text')">Text List</div>
+  <div class="tab" onclick="show('graph')">Graph</div>
+</div>
+<div id="text" class="content active">
+  <h1>Key Figures</h1>
+  <div class="category"><h2>Metamodernism</h2><ul><li>Timotheus Vermeulen</li><li>Robin van den Akker</li><li>Alison Gibbons</li><li>Jason Ānanda Josephson Storm</li><li>Luke Turner</li><li>Hanzi Freinacht</li><li>Brendan Graham Dempsey</li><li>Greg Dember</li></ul></div>
+  <div class="category"><h2>Other Frameworks</h2><ul><li>Raoul Eshelman (Performatism)</li><li>Alan Kirby (Digimodernism)</li><li>Gilles Lipovetsky (Hypermodernism)</li><li>Nicolas Bourriaud (Altermodernism)</li><li>Jeffrey T. Nealon</li><li>Mikhail Epstein</li><li>Tom Turner</li><li>Robert Samuels</li><li>Christian Moraru</li><li>Ihab Hassan</li></ul></div>
+  <div class="category"><h2>Critiques / Beyond</h2><ul><li>Brent Cooper</li><li>Samuel Ludford</li><li>Martin Paul Eve</li><li>Joseph Minich</li></ul></div>
+  <div class="category"><h2>Literary</h2><ul><li>David Foster Wallace</li><li>Jonathan Franzen</li></ul></div>
+</div>
+<div id="graph" class="content">
+  <h1>Network Graph</h1>
+  <p>Interactive graph placeholder — will be enhanced with force-directed layout.</p>
+  <div id="canvas" style="width:100%;height:600px;background:#1e293b;border-radius:8px;"></div>
+</div>
+<script>
+function show(id) {
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.content').forEach(c=>c.classList.remove('active'));
+  event.target.classList.add('active');
+  document.getElementById(id).classList.add('active');
+}
+</script>
+</body>
+</html>
